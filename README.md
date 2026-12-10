@@ -8,4 +8,4 @@
 ![](https://count.getloli.com/get/@zeroedx?theme=gelbooru)
 
 <p align="center">
-  Open Source · Technology · Exploration
+  
